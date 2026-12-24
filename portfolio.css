@@ -1,0 +1,261 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.roboto-uniquifier {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+body{
+    background-color: #EEF2F6;
+}
+header {
+  background-color: #192335;
+  text-align: center;
+  color: white;
+  padding: 40px;
+}
+header h1{
+    color: #38BDF8;
+    padding: 10px 0;
+}
+header p{
+    color: #B4AFC5;
+    padding: 10px 0;
+}
+header nav{
+  margin-top: 20px;
+
+}
+header nav a{
+ text-decoration: none;
+ margin-left: 10px;
+ padding: 10px 20px;
+ background-color: #303949;
+ border-radius: 40px;
+ color: white;
+}
+header nav a:hover{
+    background-color: #38BDD7;
+}
+main{
+    text-align:center;
+    margin: 20px;
+}
+#about,#project,#contact {
+    background-color: #FFFFFF;
+ padding: 10px 20px;
+ margin: 30px auto;
+max-width: 800px;
+ border-radius: 20px;
+
+
+}
+#about h2,#project h2,#contact h2{
+    margin: 20px;
+    text-align: left;
+    padding: 5px 10px;
+    border-left: 4px solid #38BDF8;
+   
+}
+
+#about figure img{
+  border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #38BDF8;
+    transition: all 1s;
+}
+#about figure img:hover{
+    transform: scale(1.1);
+    
+}
+#about figure figcaption{
+    font-style: italic;
+    color: #9290AB;
+    padding: 10px;
+}
+#about p{
+    color:#808796 ;
+    background-color: #dddddd7b;
+    padding: 20px 30px;
+    letter-spacing: 1.1;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+#about p strong{
+    color: black;
+}
+#about p span{
+    text-align: start;
+}
+#project{
+    
+    
+}
+#project div{
+  display: flex;
+  flex-direction:row;
+  flex-wrap: wrap;
+  gap: 30px;
+  /* border: 2px solid red; */
+ 
+    
+}
+#project div article{
+    background-color: #F8FAFC;
+    border: 2px solid #E2E8F0;
+    border-radius: 10px;
+    margin: 5px 0 5px 10px;
+    padding: 20px;
+   flex: 1;
+   transition:  all 0.5s;
+ 
+}
+#project div article:hover{
+transform: translate(0,-10px);
+box-shadow: 0 5px 10px black;
+}
+#project div article h3{
+    text-align: left;
+    margin-bottom: 10px;
+}
+#project div article p{
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 0.8rem;
+    color: #696565;
+}
+#project div article a{
+    display:block;
+    text-align: left;
+    margin:30px 5px 5px 5px;
+    background-color: #0284C7;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    width: 160px;
+}
+#project div article a:hover{
+    background-color: #38BDF8;
+}
+#skills{
+    text-align: left;
+    padding: 20px 30px;
+    background-color: #F1F5F9;
+    margin: 15px 0 15px ;
+    color: #334155;
+
+}
+#skills ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 20px;
+   
+   
+
+}
+#skills ul li{
+ background-color: #aeeffe60;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+#contact video{
+    border: 2px solid #CBD5E1;
+ max-width:100%;
+ min-width: 50%;
+ max-height: 100%;
+ border-radius: 20px;
+ margin-bottom: 20px;
+ /* padding: 20px; */
+ overflow: hidden;
+ object-fit: cover;
+ 
+}
+footer{
+    background-color: #151E31;
+color: white;
+padding: 10px 20px;
+ margin: 30px auto;
+max-width: 800px;
+ border-radius: 20px;
+
+}
+footer h2{
+     margin: 20px;
+    padding: 5px 10px;
+    border-left: 4px solid #38BDF8
+}
+footer p{
+      margin: 20px;
+    color: #FFFFFF;
+}
+footer p>a{
+    color: #38BDD7;
+    text-decoration: none;
+}
+footer p>a:hover{
+    text-decoration: underline;
+    color: #38BDF8;
+}
+footer form{
+    border-bottom: 1px solid #334155;
+}
+footer form label{
+      margin: 20px 10px;
+    color: #CBD5E1;
+    display: block;
+}
+footer form input{
+    display: block;
+    width: 60%;
+    height: 40px;
+    /* max-width: 800px; */
+    margin: 0 0 0 30px;
+    border-radius: 10px;
+    background-color: #1E293B;
+    border: 1px solid #475569;
+}
+footer form input::placeholder{
+    color: #6C7575;
+    padding: 10px 20px;
+}
+footer form textarea{
+    display: block;
+    width: 60%;
+    min-height: 150px;
+   
+    margin: 0 0 0 30px;
+    border-radius: 10px;
+    background-color: #1E293B;
+    border: 1px solid #475569; 
+}
+form button{
+     margin: 0 0 30px 30px;
+     background-color: #38BDD7;
+     padding: 15px 30px;
+     border-radius: 10px;
+     border: 1px solid #38BDD7 ;
+     color: white;
+     letter-spacing: 1.5;
+     font-size: 1.2rem;
+}
+form button:hover{
+    background-color: #0284C7;
+}
+
+footer div{
+    display: flex;
+    justify-content: space-between;
+}
+footer div p:first-child{
+    font-size: 1rem;
+    color:#888C9A ;
+}
